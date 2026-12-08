@@ -125,3 +125,39 @@ html[data-theme="dark"] .pdf-container {
     }
 
 }
+
+
+/* ==========================================
+   RESUME PAGE SPACING
+========================================== */
+
+.resume-section {
+    width: min(92%, 1020px);
+    padding-top: 20px;
+}
+
+.resume-heading {
+    margin-bottom: 30px;
+}
+
+.resume-heading h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 500;
+    letter-spacing: -1px;
+}
+
+.pdf-container {
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+html[data-theme="dark"] .resume-page {
+    background: transparent;
+}
+
+@media (max-width: 650px) {
+    .resume-section {
+        padding-top: 20px;
+    }
+}
+
