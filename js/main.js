@@ -16,9 +16,9 @@ export const state = {
             ? "es"
             : "en",
 
-    theme: localStorage.getItem("portfolio-theme") === "dark"
-        ? "dark"
-        : "light",
+    theme: localStorage.getItem("portfolio-theme") === "light"
+        ? "light"
+        : "dark",
 
     data: null,
     baseline: null,
