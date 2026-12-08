@@ -15,9 +15,9 @@ let language =
             : "en";
 
 let theme =
-    localStorage.getItem("portfolio-theme") === "dark"
-        ? "dark"
-        : "light";
+    localStorage.getItem("portfolio-theme") === "light"
+        ? "light"
+        : "dark";
 
 /* ==========================================
    DOM ELEMENTS
