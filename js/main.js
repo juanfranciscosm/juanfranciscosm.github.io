@@ -233,6 +233,9 @@ export function render() {
     document.documentElement.lang = state.language;
     document.documentElement.dataset.theme = state.theme;
 
+   $("#resume-link").href =
+    `resume.html?lang=${state.language}`;
+
     document.title =
         `${profile.name} | Engineering Portfolio`;
 
