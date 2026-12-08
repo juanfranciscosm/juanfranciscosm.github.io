@@ -1,4 +1,3 @@
-
 {
     "profile": {
         "name": "Juan Francisco Sánchez",
@@ -16,6 +15,10 @@
             {
                 "label": "GitHub",
                 "url": "https://github.com/juanfranciscosm"
+            },
+            {
+                "label": "LinkedIn ",
+                "url": "https://www.linkedin.com/in/juanfranciscosm/"
             }
         ]
     },
@@ -199,42 +202,66 @@
                 "en": "Programming",
                 "es": "Programación"
             },
-            "technologies": ["Python", "C", "C++"]
+            "technologies": [
+                "Python",
+                "C",
+                "C++"
+            ]
         },
         {
             "title": {
                 "en": "Robotics and Simulation",
                 "es": "Robótica y simulación"
             },
-            "technologies": ["ROS 2", "Isaac Sim", "Gazebo", "Nav2"]
+            "technologies": [
+                "ROS 2",
+                "Isaac Sim",
+                "Gazebo",
+                "Nav2"
+            ]
         },
         {
             "title": {
                 "en": "Embedded Systems",
                 "es": "Sistemas embebidos"
             },
-            "technologies": ["ESP32", "PlatformIO", "Raspberry Pi"]
+            "technologies": [
+                "ESP32",
+                "PlatformIO",
+                "Raspberry Pi"
+            ]
         },
         {
             "title": {
                 "en": "Computer Vision",
                 "es": "Visión por computadora"
             },
-            "technologies": ["OpenCV", "CLIPSeg"]
+            "technologies": [
+                "OpenCV",
+                "CLIPSeg"
+            ]
         },
         {
             "title": {
                 "en": "Mechanical Design",
                 "es": "Diseño mecánico"
             },
-            "technologies": ["SolidWorks", "Blender"]
+            "technologies": [
+                "SolidWorks",
+                "Blender"
+            ]
         },
         {
             "title": {
                 "en": "Development Tools",
                 "es": "Herramientas de desarrollo"
             },
-            "technologies": ["Git", "GitHub", "Linux", "Ubuntu"]
+            "technologies": [
+                "Git",
+                "GitHub",
+                "Linux",
+                "Ubuntu"
+            ]
         }
     ],
     "publications": [],
@@ -245,4 +272,3 @@
         }
     ]
 }
-
