@@ -1,0 +1,477 @@
+
+/* ==========================================
+   1. DESIGN TOKENS
+========================================== */
+
+:root {
+    --background: #f8fafc;
+    --surface: #ffffff;
+    --surface-alt: #eff4f9;
+    --text: #17283b;
+    --muted: #64748b;
+    --accent: #1765a0;
+    --accent-soft: #e5eff8;
+    --border: #dce4ed;
+    --shadow: 0 5px 20px rgba(15, 23, 42, 0.05);
+    --radius: 12px;
+    --max-width: 1100px;
+}
+
+html[data-theme="dark"] {
+    color-scheme: dark;
+    --background: #0d1420;
+    --surface: #172231;
+    --surface-alt: #111c2b;
+    --text: #e5edf5;
+    --muted: #a1afbf;
+    --accent: #80c7ff;
+    --accent-soft: #20374b;
+    --border: #2c3c4e;
+    --shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ==========================================
+   2. GLOBAL STYLES
+========================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    margin: 0;
+    font-family: Inter, -apple-system, BlinkMacSystemFont,
+                 "Segoe UI", Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+h1, h2, h3 {
+    line-height: 1.25;
+}
+
+p {
+    overflow-wrap: anywhere;
+}
+
+.container {
+    width: min(92%, var(--max-width));
+    margin-inline: auto;
+}
+
+.muted {
+    color: var(--muted);
+}
+
+.eyebrow {
+    color: var(--accent);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* ==========================================
+   3. NAVIGATION
+========================================== */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    min-height: 72px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    color: var(--text);
+    font-weight: 750;
+    font-size: 1.2rem;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+nav a {
+    color: var(--muted);
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+.controls {
+    display: flex;
+    gap: 8px;
+}
+
+.controls button,
+#open-editor {
+    padding: 7px 12px;
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+#menu-button {
+    display: none;
+}
+
+/* ==========================================
+   4. HERO
+========================================== */
+
+.hero {
+    padding: 90px 0;
+    background: var(--surface-alt);
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.hero h1 {
+    margin: 15px 0;
+    font-size: clamp(2.3rem, 5vw, 3.5rem);
+    letter-spacing: -1.5px;
+}
+
+.hero h2 {
+    color: var(--accent);
+    font-size: 1.35rem;
+    font-weight: 500;
+}
+
+.hero p {
+    max-width: 680px;
+}
+
+.profile {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.portrait {
+    width: 240px;
+    height: 240px;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    border-radius: 50%;
+    background: var(--accent-soft);
+    border: 6px solid var(--surface);
+    box-shadow: var(--shadow);
+}
+
+.portrait span {
+    font-size: 4rem;
+    font-weight: 700;
+    color: var(--accent);
+}
+
+.portrait img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 18px;
+    color: var(--text);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.button.primary {
+    background: var(--accent);
+    color: #ffffff;
+    border-color: var(--accent);
+}
+
+html[data-theme="dark"] .button.primary {
+    color: #0d1420;
+}
+
+/* ==========================================
+   5. SECTIONS AND CARDS
+========================================== */
+
+.section {
+    padding: 60px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.section h2 {
+    font-size: 2rem;
+    margin: 8px 0 28px;
+}
+
+.section-description {
+    max-width: 850px;
+    font-size: 1.05rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.projects-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+.card-body {
+    padding: 24px;
+}
+
+.card h3 {
+    margin: 8px 0;
+    font-size: 1.2rem;
+}
+
+.card p {
+    font-size: 0.95rem;
+}
+
+.card-image {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    background: var(--surface-alt);
+}
+
+.card-placeholder {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 16 / 10;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.meta {
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: 15px;
+}
+
+.tag {
+    padding: 4px 10px;
+    border-radius: 6px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.timeline {
+    display: grid;
+    gap: 20px;
+    border-left: 2px solid var(--accent);
+    padding-left: 22px;
+}
+
+.card-link {
+    display: inline-block;
+    margin-top: 15px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+details {
+    margin-top: 15px;
+}
+
+summary {
+    color: var(--accent);
+    cursor: pointer;
+}
+
+/* ==========================================
+   6. FOOTER
+========================================== */
+
+.footer {
+    background: var(--surface);
+    padding: 25px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+/* ==========================================
+   7. RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 1000px) {
+    #menu-button {
+        display: inline-block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 72px;
+        padding: 20px;
+        background: var(--surface);
+        border-bottom: 1px solid var(--border);
+    }
+
+    nav.open {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    .hero {
+        padding: 50px 0;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .profile {
+        grid-row: 1;
+    }
+
+    .portrait {
+        width: 170px;
+        height: 170px;
+    }
+
+    .grid,
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 40px 0;
+    }
+
+    .footer-content {
+        flex-wrap: wrap;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
