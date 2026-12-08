@@ -1,1 +1,248 @@
 
+{
+    "profile": {
+        "name": "Juan Francisco Sánchez",
+        "title": {
+            "en": "Mechatronics Engineering | Robotics Software & Simulation",
+            "es": "Ingeniería Mecatrónica | Software Robótico y Simulación"
+        },
+        "description": {
+            "en": "Mechatronics engineering student interested in autonomous robotics, computer vision, embedded systems and software development.",
+            "es": "Estudiante de Ingeniería Mecatrónica interesado en robótica autónoma, visión por computadora, sistemas embebidos y desarrollo de software."
+        },
+        "location": "Guayaquil, Ecuador",
+        "image": "",
+        "links": [
+            {
+                "label": "GitHub",
+                "url": "https://github.com/juanfranciscosm"
+            }
+        ]
+    },
+    "about": {
+        "en": "I am a Mechatronics Engineering student at ESPOL, passionate about developing robotic systems that integrate software, electronics and mechanical engineering. My professional interests include autonomous navigation, computer vision, robotics simulation and applied research.",
+        "es": "Soy estudiante de Ingeniería Mecatrónica en ESPOL, apasionado por el desarrollo de sistemas robóticos que integren software, electrónica e ingeniería mecánica. Mis intereses profesionales incluyen navegación autónoma, visión por computadora, simulación robótica e investigación aplicada."
+    },
+    "experience": [
+        {
+            "title": {
+                "en": "Research Assistant",
+                "es": "Ayudante de investigación"
+            },
+            "organization": "CTI - ESPOL",
+            "period": "2026",
+            "description": {
+                "en": "Research on semantic perception and autonomous navigation for mobile robots using simulation environments.",
+                "es": "Investigación sobre percepción semántica y navegación autónoma para robots móviles mediante entornos de simulación."
+            },
+            "details": {
+                "en": "Integration of ROS 2, NVIDIA Isaac Sim, Nav2 and semantic segmentation using RGB-D cameras.",
+                "es": "Integración de ROS 2, NVIDIA Isaac Sim, Nav2 y segmentación semántica mediante cámaras RGB-D."
+            },
+            "technologies": [
+                "ROS 2",
+                "Python",
+                "Isaac Sim",
+                "Nav2",
+                "CLIPSeg"
+            ],
+            "image": "",
+            "url": ""
+        },
+        {
+            "title": {
+                "en": "Retail Associate and Cashier",
+                "es": "Asistente de tienda y cajero"
+            },
+            "organization": "Eagles Beachwear - Work and Travel",
+            "period": "Feb 2026 - May 2026",
+            "description": {
+                "en": "Customer service, checkout operations, inventory recording and merchandise organization across four stores.",
+                "es": "Atención al cliente, manejo de caja, registro de inventario y organización de productos en cuatro tiendas de la empresa."
+            },
+            "details": {
+                "en": "International work experience in the United States.",
+                "es": "Experiencia laboral internacional en Estados Unidos."
+            },
+            "technologies": [
+                "Teamwork",
+                "Customer Service",
+                "Communication"
+            ],
+            "image": "",
+            "url": ""
+        }
+    ],
+    "education": [
+        {
+            "title": {
+                "en": "Mechatronics Engineering",
+                "es": "Ingeniería Mecatrónica"
+            },
+            "organization": "ESPOL",
+            "period": "2018 - Present",
+            "description": {
+                "en": "Interdisciplinary engineering education in mechanics, electronics, programming, control systems and robotics.",
+                "es": "Formación interdisciplinaria en mecánica, electrónica, programación, sistemas de control y robótica."
+            },
+            "details": {
+                "en": "",
+                "es": ""
+            },
+            "technologies": [],
+            "image": "",
+            "url": "https://www.espol.edu.ec/"
+        }
+    ],
+    "projects": [
+        {
+            "title": {
+                "en": "Autonomous Semantic Navigation",
+                "es": "Navegación semántica autónoma"
+            },
+            "organization": "CTI - ESPOL",
+            "period": "2026",
+            "description": {
+                "en": "Integration of semantic object perception and autonomous navigation for mobile robots.",
+                "es": "Integración de percepción semántica de objetos y navegación autónoma para robots móviles."
+            },
+            "details": {
+                "en": "RGB-D processing, semantic segmentation, 3D object localization and Nav2 integration. Research in progress.",
+                "es": "Procesamiento RGB-D, segmentación semántica, localización tridimensional e integración con Nav2. Investigación en desarrollo."
+            },
+            "technologies": [
+                "ROS 2",
+                "Isaac Sim",
+                "Nav2",
+                "Python"
+            ],
+            "image": "",
+            "url": ""
+        },
+        {
+            "title": {
+                "en": "Robotic Arm Waste Sorter",
+                "es": "Brazo robótico clasificador de residuos"
+            },
+            "organization": "Academic Project - ESPOL",
+            "period": "2026",
+            "description": {
+                "en": "Development of a robotic arm prototype controlled by an ESP32.",
+                "es": "Desarrollo de un prototipo de brazo robótico controlado mediante ESP32."
+            },
+            "details": {
+                "en": "Servo motor control, PWM, serial communication and computer vision integration.",
+                "es": "Control de servomotores, PWM, comunicación serial e integración de visión por computadora."
+            },
+            "technologies": [
+                "ESP32",
+                "C++",
+                "PlatformIO",
+                "Python",
+                "OpenCV"
+            ],
+            "image": "",
+            "url": "https://github.com/juanfranciscosm"
+        },
+        {
+            "title": {
+                "en": "SecurePark",
+                "es": "SecurePark"
+            },
+            "organization": "AIROS - ESPOL",
+            "period": "2026",
+            "description": {
+                "en": "Computer vision and automation project for intelligent parking management.",
+                "es": "Proyecto de visión por computadora y automatización para la gestión inteligente de estacionamientos."
+            },
+            "details": {
+                "en": "Parking occupancy detection and integration of intelligent sensors. Project in development.",
+                "es": "Detección de ocupación de plazas e integración de sensores inteligentes. Proyecto en desarrollo."
+            },
+            "technologies": [
+                "Python",
+                "Computer Vision",
+                "IoT"
+            ],
+            "image": "",
+            "url": "https://airos-espol.github.io/"
+        }
+    ],
+    "leadership": [
+        {
+            "title": {
+                "en": "President - AIROS",
+                "es": "Presidente - AIROS"
+            },
+            "organization": "AIROS - ESPOL",
+            "period": "2025 - 2026",
+            "description": {
+                "en": "Leadership and coordination of multidisciplinary teams focused on robotics, technological development and technical education.",
+                "es": "Liderazgo y coordinación de equipos multidisciplinarios orientados a robótica, desarrollo tecnológico y formación técnica."
+            },
+            "details": {
+                "en": "",
+                "es": ""
+            },
+            "technologies": [
+                "Leadership",
+                "Project Management",
+                "Teamwork"
+            ],
+            "image": "",
+            "url": "https://airos-espol.github.io/"
+        }
+    ],
+    "skills": [
+        {
+            "title": {
+                "en": "Programming",
+                "es": "Programación"
+            },
+            "technologies": ["Python", "C", "C++"]
+        },
+        {
+            "title": {
+                "en": "Robotics and Simulation",
+                "es": "Robótica y simulación"
+            },
+            "technologies": ["ROS 2", "Isaac Sim", "Gazebo", "Nav2"]
+        },
+        {
+            "title": {
+                "en": "Embedded Systems",
+                "es": "Sistemas embebidos"
+            },
+            "technologies": ["ESP32", "PlatformIO", "Raspberry Pi"]
+        },
+        {
+            "title": {
+                "en": "Computer Vision",
+                "es": "Visión por computadora"
+            },
+            "technologies": ["OpenCV", "CLIPSeg"]
+        },
+        {
+            "title": {
+                "en": "Mechanical Design",
+                "es": "Diseño mecánico"
+            },
+            "technologies": ["SolidWorks", "Blender"]
+        },
+        {
+            "title": {
+                "en": "Development Tools",
+                "es": "Herramientas de desarrollo"
+            },
+            "technologies": ["Git", "GitHub", "Linux", "Ubuntu"]
+        }
+    ],
+    "publications": [],
+    "contact": [
+        {
+            "label": "GitHub",
+            "url": "https://github.com/juanfranciscosm"
+        }
+    ]
+}
+
