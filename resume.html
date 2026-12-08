@@ -1,1 +1,219 @@
 
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Professional resume of Juan Francisco Sánchez">
+
+    <title>Resume | Juan Francisco Sánchez</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <link rel="stylesheet" href="css/resume.css">
+
+    <script src="js/resume.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header class="header">
+
+        <div class="container navbar">
+
+            <a href="resume.html"
+               class="resume-link active"
+               aria-current="page"
+               data-en="Resume"
+               data-es="Currículum">
+                Resume
+            </a>
+
+            <nav id="navigation"
+                 aria-label="Main navigation">
+
+                <a href="index.html#home"
+                   data-section="home"
+                   data-en="Home"
+                   data-es="Inicio">
+                    Home
+                </a>
+
+                <a href="index.html#about"
+                   data-section="about"
+                   data-en="About"
+                   data-es="Sobre mí">
+                    About
+                </a>
+
+                <a href="index.html#experience"
+                   data-section="experience"
+                   data-en="Experience"
+                   data-es="Experiencia">
+                    Experience
+                </a>
+
+                <a href="index.html#education"
+                   data-section="education"
+                   data-en="Education"
+                   data-es="Educación">
+                    Education
+                </a>
+
+                <a href="index.html#projects"
+                   data-section="projects"
+                   data-en="Projects"
+                   data-es="Proyectos">
+                    Projects
+                </a>
+
+                <a href="index.html#leadership"
+                   data-section="leadership"
+                   data-en="Leadership"
+                   data-es="Liderazgo">
+                    Leadership
+                </a>
+
+                <a href="index.html#skills"
+                   data-section="skills"
+                   data-en="Skills"
+                   data-es="Habilidades">
+                    Skills
+                </a>
+
+                <a href="index.html#contact"
+                   data-section="contact"
+                   data-en="Contact"
+                   data-es="Contacto">
+                    Contact
+                </a>
+
+            </nav>
+
+            <div class="controls">
+
+                <button id="language-button"
+                        aria-label="Change language">
+                    ES
+                </button>
+
+                <button id="theme-button"
+                        aria-label="Change theme">
+                    ☾
+                </button>
+
+                <button id="menu-button"
+                        aria-label="Menu"
+                        aria-controls="navigation"
+                        aria-expanded="false">
+                    ☰
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- RESUME SECTION -->
+
+    <main class="resume-page">
+
+        <section class="resume-section">
+
+            <div class="resume-heading">
+
+                <h1 data-en="Resume"
+                    data-es="Currículum">
+                    Resume
+                </h1>
+
+                <p data-en="Professional experience, education and technical qualifications."
+                   data-es="Experiencia profesional, educación y competencias técnicas.">
+                    Professional experience, education and technical qualifications.
+                </p>
+
+            </div>
+
+            <!-- DOCUMENT ACTIONS -->
+
+            <div class="resume-actions">
+
+                <a href="assets/cv/resume.pdf"
+                   class="button primary"
+                   download="Juan_Francisco_Sanchez_CV.pdf"
+                   data-en="↓ Download resume"
+                   data-es="↓ Descargar currículum">
+                    ↓ Download resume
+                </a>
+
+                <a href="assets/cv/resume.pdf"
+                   class="button"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   data-en="↗ Open PDF"
+                   data-es="↗ Abrir PDF">
+                    ↗ Open PDF
+                </a>
+
+            </div>
+
+            <!-- PDF VIEWER -->
+
+            <div class="pdf-container">
+
+                <iframe
+                    id="resume-viewer"
+                    class="pdf-viewer"
+                    src="assets/cv/resume.pdf#toolbar=1&navpanes=0"
+                    title="Professional resume">
+                </iframe>
+
+            </div>
+
+            <p class="pdf-help"
+               data-en="If the document is not displayed, use the Open PDF or Download resume buttons."
+               data-es="Si el documento no se visualiza correctamente, utiliza los botones Abrir PDF o Descargar currículum.">
+                If the document is not displayed,
+                use the Open PDF or Download resume buttons.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <p>
+                © <span id="year"></span>
+                Juan Francisco Sánchez
+            </p>
+
+            <a href="index.html#home"
+               data-section="home"
+               data-en="Back to portfolio"
+               data-es="Volver al portafolio">
+                Back to portfolio
+            </a>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
+
