@@ -475,3 +475,38 @@ summary {
         scroll-behavior: auto;
     }
 }
+
+/* ==========================================
+   RESUME NAVIGATION BUTTON
+========================================== */
+
+.resume-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 18px;
+
+    background: var(--accent-soft);
+    color: var(--accent);
+
+    border: 1px solid var(--accent);
+    border-radius: 10px;
+
+    font-size: 0.95rem;
+    font-weight: 700;
+    white-space: nowrap;
+
+    transition: background 0.2s, color 0.2s;
+}
+
+.resume-link:hover,
+.resume-link.active {
+    background: var(--accent);
+    color: #ffffff;
+    text-decoration: none;
+}
+
+html[data-theme="dark"] .resume-link:hover,
+html[data-theme="dark"] .resume-link.active {
+    color: #0d1420;
+}
